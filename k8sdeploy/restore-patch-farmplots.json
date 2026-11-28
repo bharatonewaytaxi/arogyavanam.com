@@ -1,0 +1,4 @@
+[
+ {"op":"add","path":"/spec/template/spec/volumes/-","value":{"name":"seo-farmplots-20261128","configMap":{"name":"seo-farmplots-20261128"}}},
+ {"op":"add","path":"/spec/template/spec/containers/0/volumeMounts/-","value":{"name":"seo-farmplots-20261128","mountPath":"/app/dist/farm-plots-near-bangalore/index.html","subPath":"farm-plots-near-bangalore.html","readOnly":true}}
+]
